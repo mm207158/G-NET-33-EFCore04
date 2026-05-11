@@ -15,5 +15,6 @@ namespace G_NET_33_EFCore04.Models
         public DateTime HireDate { get; set; }
         public Branch Branch { get; set; }
 
+        
     }
 }
